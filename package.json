@@ -1,0 +1,19 @@
+{
+    "scripts": {
+        "test": "jest --verbose",
+        "number-test": "jest --verbose numberFunctions.test.js",
+        "string-test": "jest --verbose stringFunctions.test.js"
+    },
+    "devDependencies": {
+        "jest": "^29.7.0",
+        "jest-each": "^28.1.3"
+    },
+    "name": "passing-tests",
+    "version": "1.0.0",
+    "description": "Practice of your testing knowlege and JavaScript coding skills by analysing an existing test suite & writing functions to ensure the successful passage of all tests.",
+    "main": "numberFunctions.js",
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs"
+}
